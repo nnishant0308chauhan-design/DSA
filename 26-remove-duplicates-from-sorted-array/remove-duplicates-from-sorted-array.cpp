@@ -9,8 +9,7 @@ public:
                 nums[j]=nums[i];
             }
             i++;
-        } 
+        }
         return j+1;
-
     }
 };
